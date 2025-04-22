@@ -3,3 +3,4 @@
 - [Installation Guide](https://github.com/4jamesccraven/mkdev/wiki/Installing)
     - [Shell Completions/Man Page](https://github.com/4jamesccraven/mkdev/wiki/Utilities)
 - [Configuring](https://github.com/4jamesccraven/mkdev/wiki/Config)
+    - [Declaratively, with NixOS](https://github.com/4jamesccraven/mkdev/wiki/Declarative)
