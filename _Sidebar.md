@@ -1,1 +1,5 @@
+[Home](https://github.com/4jamesccraven/mkdev/wiki)
 - [Getting Started](https://github.com/4jamesccraven/mkdev/wiki/Getting-Started)
+- [Installation Guide](https://github.com/4jamesccraven/mkdev/wiki/Installing)
+    - [Shell Completions/Man Page](https://github.com/4jamesccraven/mkdev/wiki/Utilities)
+- [Configuring](https://github.com/4jamesccraven/mkdev/wiki/Config)
