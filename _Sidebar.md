@@ -1,1 +1,1 @@
-- [Getting Started](./Getting-Started.md)
+- [Getting Started](https://github.com/4jamesccraven/mkdev/wiki/Getting-Started)

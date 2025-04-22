@@ -1,8 +1,8 @@
 # Getting Started
 
 ## Setup
-- [Installation Guide](./Installing.md)
-- [Supplemental Utilities](./Utilities.md) (Optional)
+- [Installation Guide](https://github.com/4jamesccraven/mkdev/wiki/Installing)
+- [Supplemental Utilities](https://github.com/4jamesccraven/mkdev/wiki/Utilities) (Optional)
 
 ## Usage
 ### Saving Boilerplate for Later
