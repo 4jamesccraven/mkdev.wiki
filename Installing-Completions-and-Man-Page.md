@@ -1,4 +1,3 @@
-# Utilities
 Mkdev supports shell completions and man pages natively, and both can be
 generated at runtime using environment variables. Note that the steps in this
 guide are unnecessary if you are using Nix, regardless of installation method.

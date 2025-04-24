@@ -1,4 +1,3 @@
-# Configuration File Format
 Mkdev is configured via a configuration file located at
 `$XDG_CONFIG_HOME/mkdev/config.toml`. A default one is generated the first time
 mkdev attempts to interact with it if one does not exist, and can be edited

@@ -1,4 +1,3 @@
-# Installing Mkdev
 Mkdev is designed to run on any modern operating system, using any modern
 shell, provided it can make use of at least one of the following distribution
 methods. If any of the *officially supported* methods fail, feel free to

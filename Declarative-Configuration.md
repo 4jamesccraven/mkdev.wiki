@@ -1,4 +1,3 @@
-# Making Mkdev Declarative on NixOS
 It is possible to make make mkdev's config entirely declarative
 using [home-manager](https://nixos.wiki/wiki/Home_Manager).
 
