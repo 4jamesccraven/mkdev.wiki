@@ -4,7 +4,7 @@ a nix `flake.nix` or `shell.nix`.
 
 ## Tutorials
 - [Getting Started](https://github.com/4jamesccraven/mkdev/wiki/Getting-Started)
-- [Configuration File](https://github.com/4jamesccraven/mkdev/wiki/Config)
+- [Configuration File](https://github.com/4jamesccraven/mkdev/wiki/Configuration-Format-Specification)
 
 <!-- TODO: Make issue templates for feature requests -->
 ## Get Help
