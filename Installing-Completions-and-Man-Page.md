@@ -49,7 +49,7 @@ Remove-Item Env:\COMPLETE
 Installing the man page requires super user access, and is not
 officially supported for Windows.
 ```Bash
-MAN_PAGE=1 mk > mk.1
+MANPAGE=true mk > mk.1
 sudo mkdir -p /usr/local/share/man/man1
 sudo cp mk.1 /usr/local/share/man/man1/
 sudo mandb  # optional, updates man-db cache
