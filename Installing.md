@@ -11,7 +11,7 @@ documentation](https://www.rust-lang.org/tools/install).
 Once you have installed Cargo, mkdev can be installed using the
 following command:
 ```Bash
-cargo install --git https://github.com/4jamesccraven/mkdev
+cargo install mkdev
 ```
 Alternatively, it is possible to clone the repo and manually install it, like
 so:
