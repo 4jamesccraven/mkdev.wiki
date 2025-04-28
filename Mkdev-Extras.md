@@ -7,7 +7,7 @@ To make using mkdev more user friendly, some scripts can be found in this reposi
 
 ## Installing
 ### With Nix
-The primary flake offers all current and will offer future scripts as a package, just like mkdev itself. For example, `mkf` could be installed like so (assuming flakes, see [the primary installation guide](https://github.com/4jamesccraven/mkdev/wiki/Installing#nixnixos for more):
+The primary flake offers all current and will offer future scripts as a package, just like mkdev itself. For example, `mkf` could be installed like so (assuming flakes, see [the primary installation guide](https://github.com/4jamesccraven/mkdev/wiki/Installing#nixnixos) for more):
 
 ```nix
   environment.systemPackages = with pkgs; [
