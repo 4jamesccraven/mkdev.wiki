@@ -3,8 +3,21 @@ shell, provided it can make use of at least one of the following distribution
 methods. If any of the *officially supported* methods fail, feel free to
 [open an issue](https://github.com/4jamesccraven/mkdev/issues/new).
 
+> [!NOTE]
+> Currently all supported methods of installation besides releases require
+> compiling mkdev. It is relatively lightweight, and this should not be
+> difficult on any modern hardware
+
+## Arch Linux (AUR)
+Mkdev can be installed from the
+[AUR](https://aur.archlinux.org/packages/mkdev), under the name `mkdev`. This
+can be done with any AUR helper, such as `yay`.
+```bash
+yay -S mkdev
+```
+
 ## Cargo
-The most straightforward way to install mkdev in most cases is to install it
+The most straight-forward way to install mkdev in most cases is to install it
 with cargo. To get cargo/rustup, see [the official
 documentation](https://www.rust-lang.org/tools/install).
 
