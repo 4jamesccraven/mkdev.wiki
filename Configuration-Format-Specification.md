@@ -13,6 +13,7 @@ recipe_dir = "NULL"
 day = "date +%d"
 dir = "mk::dir"
 month = "date +%m"
+name = "mk::name"
 user = "whoami"
 year = "date +%Y"
 ```
@@ -26,7 +27,7 @@ year = "date +%Y"
 ### Top-Level Keys and Tables
 | Key        | Type            | Default                                                  |
 |------------|-----------------|----------------------------------------------------------|
-| recipe_dir | path [optional] | Null (evaluates to `$XDG_CONFIG_HOME/mkdev/config.toml`) |
+| recipe_dir | path [optional] | Null (evaluates to `$XDG_DATA_HOME/mkdev`)               |
 | Subs       | table           | See below.                                               |
 
 
@@ -44,6 +45,7 @@ any number of:
 | user   | `whoami`   |
 | day    | `date +%d` |
 | month  | `date +%m` |
+| name   | mk::name   |
 | year   | `date +%Y` |
 
 
@@ -54,4 +56,5 @@ any number of:
     1. A command to be passed to the operating system, e.g., `ls -l | grep hello.txt`
     2. One of the following special mkdev escapes:
         1. `mk::dir`: The name of the directory in which the recipe is being instantiated
+        2. `mk::name`: The name of the project being instantiated, as defined by `mk evoke -n NAME`
 4. **table**: A TOML table that begins with `[TABLE_NAME]`, e.g., `[subs]`

@@ -11,7 +11,7 @@ documentation for `clap_complete` or `clap_mangen` may also help.
 ## Shell Completions
 To generate shell completions, mk uses `EnvComplete` to output the correct
 style of shell completions. Because of its dependency on `clap_complete`,
-mkdev only supports the following shell completions
+mkdev only supports the following shell completion formats:
 - bash
 - zsh
 - fish

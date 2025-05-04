@@ -92,10 +92,6 @@ at the command line.
 mk evoke recipe1 recip2 recipe3 -- output
 ```
 
-> [!CAUTION]
-> Running mk evoke is destructive, and it will replace conflicting files in the
-> current directory if they exist.
-
 ## Deleting a recipe
 To delete a recipe, just run `mk delete`:
 ```Bash

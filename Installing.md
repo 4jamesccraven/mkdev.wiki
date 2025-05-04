@@ -69,7 +69,7 @@ Then, you'll want to add the mkdev package to your system packages like so
   environment.systemPackages = with pkgs; [
     # Other packages
     ...
-    inputs.mkdev.packages.SYSTEM_ARCHITECTURE.mkdev
+    inputs.mkdev.packages.${pkgs.system}.mkdev
     ...
   ];
 }
@@ -108,8 +108,8 @@ The part you want is specifically the `pkgs.fetchFromGitHub` call, including the
 set that follows it (containing `owner`, `rev`, etc.).
 
 Copy [`package.nix`](https://github.com/4jamesccraven/mkdev/blob/main/package.nix) and paste
-it into your configuration, altering the `source` value with the attribute set we just
-acquired. The final product will look something like this:
+it into your configuration, altering the `source` value with the function call we just
+generated with `nix-prefetch-github`. The final product will look something like this:
 ```Nix
 {lib, pkgs}:
 
@@ -144,7 +144,7 @@ Official binaries are released on each update. To see the most recent version,
 navigate to [the release
 page](https://github.com/4jamesccraven/mkdev/releases). While officially
 supported, I currently do not have the capacity to test these. They are not
-different from a manually compiled binary, but they may have more bugs. Please
+different from a manually compiled binary, but they are simply untested. Please
 [open an issue](https://github.com/4jamesccraven/mkdev/issues/new) if you
 encounter any issues, or would like to request binaries for different
 architectures.
