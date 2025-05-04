@@ -16,9 +16,9 @@ for declarative configuration of mkdev.
       enable = true;
 
       # This is the default value, it is not necessary to manually specify it.
-      package = inputs.mkdev.${pkgs.system}.mkev;
+      package = inputs.mkdev.packages.${pkgs.system}.mkdev;
 
-      extraPackages = with inputs.mkdev.${pkgs.system}; [
+      extraPackages = with inputs.mkdev.packages.${pkgs.system}; [
         mkf
       ];
 
@@ -44,7 +44,9 @@ for declarative configuration of mkdev.
         {
           name = "example";
           description = "An example declarative recipe!";
-          languages = [ "text" ];
+          # They won't show on GitHub, but there are escape characters
+          # surrounding these colour codes.
+          languages = [ "[37mText[0m" ];
           contents = {
             {
               name = "example.txt";
@@ -57,7 +59,7 @@ for declarative configuration of mkdev.
         {
           name = "example2";
           description = "Another example declarative recipe!";
-          languages = [ "text" ];
+          languages = [ "[37m=Text[0m" ];
           contents = {
             {
               name = "example.txt";
@@ -114,12 +116,18 @@ mk imprint my_new_recipe --description 'A declarative recipe.' --to-nix new_reci
 From there you can copy the contents of the newly generated file into
 `home-manager.users.user.programs.mkdev.recipes`.
 
-> [!WARNING] Currently, the colour of each language is just an embedded escape
+> [!WARNING] 
+> Currently, the colour of each language is just an embedded escape
 > code. You must make sure that the actual escape code is copied to the final
-> nix file. In neovim, the symbol will appear as `^[`. Others may simply show a
-> box that says ESC inside it. If that character is not present, the colour
-> codes will be printed literally to the screen during `mk show`. The character
-> in question is this one: 
+> nix file. 
+
+In neovim, the symbol will appear as `^[`. Others may simply show a
+box that says ESC inside it. If that character is not present, the colour
+codes will be printed literally to the screen during `mk show`.
+
+> [!TIP]
+> Most terminal emulators will display the character in question if you type
+> ctrl+v then press escape.
 
 The recipes generated to the location you specify can still be deleted with mk
 delete, but they will be regenerated with a rebuild. Additionally,
