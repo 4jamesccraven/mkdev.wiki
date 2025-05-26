@@ -1,4 +1,4 @@
-The flake that supplies provides the mk binary also exposes a custom
+The flake that provides the mk binary also exposes a custom
 [home-manager](https://nixos.wiki/wiki/Home_Manager) module to allow
 for declarative configuration of mkdev.
 
