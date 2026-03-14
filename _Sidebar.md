@@ -2,7 +2,6 @@
 - **Installation**
     - [Installation Guide](https://github.com/4jamesccraven/mkdev/wiki/Installing)
     - [Shell Completions/Man Page](https://github.com/4jamesccraven/mkdev/wiki/Installing-Completions-and-Man-Page)
-    - [Mkdev Extras (Shell Scripts)](https://github.com/4jamesccraven/mkdev/wiki/Mkdev-Extras)
 - **Usage**
     - [Getting Started](https://github.com/4jamesccraven/mkdev/wiki/Getting-Started)
 - **Configuration**
