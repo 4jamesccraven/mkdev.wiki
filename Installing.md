@@ -1,25 +1,6 @@
-Mkdev is designed to run on any modern operating system, using any modern
-shell, provided it can make use of at least one of the following distribution
-methods. If any of the *officially supported* methods fail, feel free to
-[open an issue](https://github.com/4jamesccraven/mkdev/issues/new).
-
-> [!NOTE]
-> Currently all supported methods of installation besides releases require
-> compiling mkdev. It is relatively lightweight, and this should not be
-> difficult on any modern hardware
-
-## Arch Linux (AUR)
-Mkdev can be installed from the
-[AUR](https://aur.archlinux.org/packages/mkdev), under the name `mkdev`. This
-can be done with any AUR helper, such as `yay`.
-```bash
-yay -S mkdev
-```
-
 ## Cargo
-The most straight-forward way to install mkdev in most cases is to install it
-with cargo. To get cargo/rustup, see [the official
-documentation](https://www.rust-lang.org/tools/install).
+mkdev is hosted on crates.io can be installed with cargo.
+To get cargo/rustup, see [the official documentation](https://www.rust-lang.org/tools/install).
 
 Once you have installed Cargo, mkdev can be installed using the
 following command:
@@ -33,44 +14,44 @@ git clone https://github.com/4jamesccraven/mkdev
 cargo install
 ```
 
+## Arch Linux (AUR)
+Mkdev can be installed from the
+[AUR](https://aur.archlinux.org/packages/mkdev), under the name `mkdev`. This
+can be done with any AUR helper, such as `yay`.
+```bash
+yay -S mkdev
+```
+
 ## Nix/NixOS
 ### Flakes (Recommended)
 #### NixOS
-Firstly, you'll want to add the mkdev flake as an input to your
-system flake, like so:
-```Nix
+Add mkdev as an input to your `flake.nix` just like any other input (e.g., `nixpkgs`)
+```nix
 {
-  description = "mkdev installation example";
-
   inputs = {
-    nixpkgs.url = "github:nixos/nixpkgs?ref=nixos-unstable";
-    mkdev.url = "github:4jamesccraven/mkdev";
-  };
-
-  outputs =
-    {nixpkgs, ...}@inputs:
-    {
-       nixosConfigurations.HOSTNAME = nixpkgs.lib.nixosSystem {
-         specialArgs = {
-           inherit inputs;
-         };
-         modules = [
-           ./configuration.nix
-         ];
-       };
+    nixpkgs.url = "github:nixos/nixpkgs?ref=unstable"; # or similar
+    mkdev = {
+      url = "github:4jamesccraven/mkdev";
+      inputs.nixpkgs.follows = "nixpkgs"; # optional, but recommended
     };
+  };
 }
 ```
-Then, you'll want to add the mkdev package to your system packages like so
-```Nix
-{pkgs, inputs}:
-
+Then enable the overlay in your configuration
+```nix
+{ inputs, ... }:
+{
+  nixpkgs.overlays = [
+    inputs.mkdev.overlays.default
+  ];
+}
+```
+With the overlay added, you can install mkdev as normal:
+```nix
+{ pkgs, ... }:
 {
   environment.systemPackages = with pkgs; [
-    # Other packages
-    ...
-    inputs.mkdev.packages.${pkgs.system}.mkdev
-    ...
+    mkdev
   ];
 }
 ```
@@ -107,8 +88,8 @@ in
 The part you want is specifically the `pkgs.fetchFromGitHub` call, including the attribute
 set that follows it (containing `owner`, `rev`, etc.).
 
-Copy [`package.nix`](https://github.com/4jamesccraven/mkdev/blob/main/package.nix) and paste
-it into your configuration, altering the `source` value with the function call we just
+Copy [`mkdev.nix`](https://github.com/4jamesccraven/mkdev/blob/main/nix/mkdev.nix) and paste
+it into your configuration, altering the `src` value with the function call we just
 generated with `nix-prefetch-github`. The final product will look something like this:
 ```Nix
 {lib, pkgs}:
@@ -124,18 +105,11 @@ rustPlatform.buildRustPackage {
     hash = "sha256-oFmZ3/w43BMiD4+I+i0+7imMZVYEPy/4mW6cfvspGT8=";
   };
 
-  cargoLock.lockFile = ./Cargo.lock;
+  cargoLock.lockFile = ../Cargo.lock;
 
   # ...
 }
 ```
-A couple of things to note: this is not, and never will be officially supported
-by me. I have explained here how to make a package, not how to incorporate this
-into your configuration. I have a couple of things I've had to manually package
-this way before, so you can look into what I've done for inspiration if you
-would like.
-
-[4jamesccraven/nixos-configs/custom-derivations](https://github.com/4jamesccraven/nixos-configs/tree/main/custom-derivations)
 
 </details>
 
