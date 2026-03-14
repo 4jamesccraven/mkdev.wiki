@@ -10,8 +10,8 @@ documentation for `clap_complete` or `clap_mangen` may also help.
 
 ## Shell Completions
 To generate shell completions, mk uses `EnvComplete` to output the correct
-style of shell completions. Because of its dependency on `clap_complete`,
-mkdev only supports the following shell completion formats:
+style of shell completions. Because it uses `clap_complete` under the hood,
+mkdev supports the following shell completion formats:
 - bash
 - zsh
 - fish
@@ -46,11 +46,9 @@ Remove-Item Env:\COMPLETE
 ```
 
 ## Man Page
-Installing the man page requires super user access, and is not
-officially supported for Windows.
 ```Bash
-MANPAGE=true mk > mk.1
+MANPAGE=true mk
 sudo mkdir -p /usr/local/share/man/man1
-sudo cp mk.1 /usr/local/share/man/man1/
+sudo cp ./mkdev-man/* /usr/local/share/man/man1
 sudo mandb  # optional, updates man-db cache
 ```
