@@ -4,6 +4,9 @@ Mkdev is configured via a configuration file located at
 mkdev attempts to interact with it if one does not exist, and can be edited
 from that point on.
 
+> [!TIP]
+> This references the configuration file for: v3.4.1
+
 ## Default Configuration File
 
 ```toml
@@ -17,6 +20,7 @@ year = "date +%Y"
 
 [recipe_fmt]
 recipes_join = "\n"
+recipes_suffix = "\n"
 recipe_fmt = "{name} ({langs}){desc}"
 name_fmt = "{name}"
 name_bold = true
@@ -72,6 +76,7 @@ Controls how recipes are rendered to the terminal.
 | Key                | Type              | Default                    | Description                                                                                      |
 |--------------------|-------------------|----------------------------|--------------------------------------------------------------------------------------------------|
 | `recipes_join`     | string            | `"\n"`                     | The string used to join multiple formatted recipes in a listing.                                 |
+| `recipes_suffix`   | string            | `"\n"`                     | The string that comes after all recipes are printed.                                             |
 | `show_descriptions`| bool *(optional)* | None                       | When set, foreces the description to either be shown or not.                                     |
 | `recipe_fmt`       | string            | `"{name} ({langs}){desc}"` | Template for rendering a single recipe. Supports `{name}`, `{langs}`, and `{desc}` placeholders. |
 
