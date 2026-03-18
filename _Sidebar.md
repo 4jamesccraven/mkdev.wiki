@@ -7,3 +7,6 @@
 - **Configuration**
     - [Config File Format](https://github.com/4jamesccraven/mkdev/wiki/Configuration-Format-Specification)
     - [Declaratively, with NixOS](https://github.com/4jamesccraven/mkdev/wiki/Declarative-Configuration)
+- **For Developers**
+    - [Versioning Scheme](https://github.com/4jamesccraven/mkdev/wiki/Versioning.md)
+    - [Licensing Info for Contributors](https://github.com/4jamesccraven/mkdev/wiki/Contribution-Licensing-Information.md)
