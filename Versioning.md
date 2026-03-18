@@ -1,4 +1,4 @@
-This project does **not** use semantic versioning, though the versioning schema
+This project does **not** use semantic versioning, though the versioning scheme
 is somewhat similar.
 
 The versioning scheme is `vPROJECT.MAJOR.MINOR`. The following outlines what
