@@ -1,6 +1,8 @@
 The mkdev flake also exposes a custom [home-manager](https://nixos.wiki/wiki/Home_Manager) module to allow
 for declarative configuration of mkdev.
 
+For a list of mkdev options see `mkdev-config(5)`. For versions older than 3.4.2 consult [this wiki page](https://github.com/4jamesccraven/mkdev/wiki/Configuration-Format-Specification)
+
 ## Example
 ```Nix
 { pkgs, inputs, ... }:
