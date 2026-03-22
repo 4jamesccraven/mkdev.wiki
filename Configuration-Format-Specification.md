@@ -4,8 +4,13 @@ Mkdev is configured via a configuration file located at
 mkdev attempts to interact with it if one does not exist, and can be edited
 from that point on.
 
-> [!TIP]
-> This references the configuration file for: v3.4.1
+> [!WARNING]
+> This wiki page is correct for v3.4.1, and will no longer be updated.
+> 
+> **For mkdev versions 3.4.2 and above, use `man 5 mkdev-config` instead.**
+>
+> For version 3.4.0, the option `recipe_fmt::recipes_suffix` did not exist.
+> For versions <= 3.3.0 the entire `recipe_fmt` table did not exist.
 
 ## Default Configuration File
 
