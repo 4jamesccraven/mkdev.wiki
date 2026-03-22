@@ -5,7 +5,6 @@ configuring mkdev, among other things.
 
 ## Tutorials
 - [Getting Started](https://github.com/4jamesccraven/mkdev/wiki/Getting-Started)
-- [Configuration File](https://github.com/4jamesccraven/mkdev/wiki/Configuration-Format-Specification)
 
 ## Get Help
 - [Make an Issue](https://github.com/4jamesccraven/mkdev/issues/new)
