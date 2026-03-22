@@ -5,7 +5,6 @@
 - **Usage**
     - [Getting Started](https://github.com/4jamesccraven/mkdev/wiki/Getting-Started)
 - **Configuration**
-    - [Config File Format](https://github.com/4jamesccraven/mkdev/wiki/Configuration-Format-Specification)
     - [Declaratively, with NixOS](https://github.com/4jamesccraven/mkdev/wiki/Declarative-Configuration)
 - **For Developers**
     - [Versioning Scheme](https://github.com/4jamesccraven/mkdev/wiki/Versioning)
