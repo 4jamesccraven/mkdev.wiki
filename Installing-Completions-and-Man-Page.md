@@ -38,13 +38,6 @@ echo "source (COMPLETE=fish mk | psub)" >> ~/.config/fish/config.fish
 echo "eval (E:COMPLETE=elvish mk | slurp)" >> ~/.elvish/rc.elv
 ```
 
-### Powershell
-```Powershell
-$env:COMPLETE = "powershell"
-echo "mk.exe | Out-String | Invoke-Expression" >> $PROFILE
-Remove-Item Env:\COMPLETE
-```
-
 ## Man Page
 ```Bash
 MANPAGE=true mk
